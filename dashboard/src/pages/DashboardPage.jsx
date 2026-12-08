@@ -91,6 +91,8 @@ export function DashboardPage({ initialPreferMock = false }) {
         eventsCount={bundle.events.length}
         activeAnomaliesCount={activeAnomaliesCount}
         activitiesCount={bundle.activities.length}
+        events={bundle.events}
+        activities={bundle.activities}
         preferMock={preferMock}
         onToggleMock={() => setPreferMock((prev) => !prev)}
         onRefresh={() => loadData(preferMock)}
